@@ -1,0 +1,15 @@
+config {
+  type: "incremental",
+  schema: "mydataset",
+  name: "target_orders_table",
+  uniqueKey: ["user_id"]
+}
+ 
+select
+   user_id ,
+  first_name, 
+  last_name ,
+  email ,
+  age ,
+  created_at,
+from raw.orders

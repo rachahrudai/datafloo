@@ -1,0 +1,6 @@
+config {
+  type: "operations",
+  dependencies: ["sales_summary"]
+}
+INSERT INTO rachaa.audit_log VALUES ('sales_summary', CURRENT_TIMESTAMP());
+ 

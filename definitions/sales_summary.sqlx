@@ -1,0 +1,6 @@
+config {
+  type: "table",
+  dependencies: ["pre_cleanup"]
+}
+SELECT  city,
+  SUM(amount) AS total_sales FROM ${ref("sales_raw")}GROUP BY city

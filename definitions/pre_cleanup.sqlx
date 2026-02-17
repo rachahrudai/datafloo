@@ -1,0 +1,4 @@
+config {
+  type: "operations"
+}
+DELETE FROM rachaa.audit_log WHERE table_name = 'sales_summary';
